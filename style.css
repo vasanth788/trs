@@ -1,0 +1,287 @@
+*{
+    
+   padding:0 ;
+   margin: 0;
+   font-family:sans-serif ;
+   box-sizing:border-box ;
+   height:50px;
+   background-position: center;
+   color: black;
+
+   
+}
+
+.header{
+     height:100vh ;
+     width:100% ;
+    background-image:url("https://i.ytimg.com/vi/TwYKwaEjJd4/maxresdefault.jpg ") ;
+     background-size:cover;
+     background-position:center ;
+    color: rgb(11, 91, 161);
+    background-color: rgb(13, 41, 198);
+     
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:8% ;
+    padding-right: 8%;
+}
+nav ul li{
+    
+    list-style-type: none;
+    display:inline-block ;
+    padding:10px 10px ;
+    font-weight: bold;
+   
+
+}
+
+nav ul li a:hover{
+    color: rgb(46, 166, 185);
+    transition: 0.5s ;
+}
+
+
+
+.content{
+    position:absolute ;
+    top: 40%; 
+}
+
+h3{
+    color: darkred;
+}
+
+.about{
+   background-color: rgb(201, 17, 17);
+    height: 500px;
+    width: 100% ;
+    padding: 100px 0px;
+}
+.main{
+    width: 900px ;
+    display: flex;
+     margin:0 auto;
+    justify-content:  space-around;
+}
+
+.about-text{
+    font-size:30px ;
+    text-transform:  capitalize;
+    margin-bottom:20px ;
+    color: coral;
+
+}
+.about-text h4{
+    color: rgb(234, 255, 0);
+}
+
+.about-text h2{
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom:20px ;
+    color: rgb(225, 222, 6);
+    text-transform:capitalize ;
+}
+
+.about-text p{
+    color: deepskyblue;
+    letter-spacing:1px ;
+   line-height: 20px ;
+   font-size: 18px ;
+    margin-bottom:40px ;
+}
+
+
+
+
+
+
+.skills{
+    background-color: rgb(11, 32, 149);
+    text-align:center ;
+    height: 80vh;
+    width: 100%;
+    place-items:center ;
+    display: grid;
+    place-items: center ;
+    position: relative;
+    margin:auto ;
+    
+
+}
+
+.container{
+   display: flex;
+   gap: 20px;
+} 
+
+.skills h1{
+    color: rgb(21, 208, 208);
+}
+.card{
+    border-radius: 30px;
+    min-height:100px ;
+    min-width:170px ;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+
+}
+
+.card:nth-child(odd) {
+     background: linear-gradient(-229deg,yellow,pink);
+}
+
+.card:nth-child(even) {
+     background:linear-gradient( -229deg,rgb(34,45,67),blue) ;
+}
+
+@keyframes scroll{
+    0%{
+        transform:translateX(0) ;
+    }
+    100%{
+        transform:translateX(calc(-250px*5)) ;
+    }
+}
+
+
+
+/*contact*/
+.contact{
+    justify-content: center;
+    text-align: center;
+    height: 500px;
+
+}
+
+ input {
+            height:28px ;    
+        }
+        td{
+           height:15px ;
+           width:17px ; 
+        }
+
+
+ table{
+            margin:auto ;
+            width: 500px;
+            height: 280px;
+            font-size: 17px;
+            background-color: darkgoldenrod;
+            border-radius:10px ;
+        }
+
+  button{
+            border-radius:20px ;
+            margin-left: 120px;
+            width: 90px;
+            height: 50px;
+        }       
+
+  /*project*/
+
+.product-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width:210vh ;
+}
+
+.product-card{
+    flex: 0 1 calc(23% - 20px);
+    max-width: calc(30% - 4px);
+    background-color:rgb(36, 125, 173);
+    border-radius: 20px;
+    padding: 10px;
+    height:500px ;
+    
+    
+}
+
+.product-card img{
+    width: 80%;
+    height: 190px;
+    border-radius: 10px;
+}
+
+.product-card .product-info{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;    
+}
+
+.product-card .product-buttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+}
+
+
+.product-card .product-buttons button{
+    border-radius: 6px;
+    padding: 3px; 
+    font-size:10px ;  
+}
+
+
+.product-buttons :nth-child(1){
+    background-color: darkgoldenrod;
+}
+
+.product-buttons :nth-child(2){
+    background-color: darkgreen;
+}
+
+
+.product-card .product-info h3{
+    color: antiquewhite;
+    font-size:17px ;
+}
+
+.product-card .product-info h4{
+     
+    border:1px solid black;
+    border-radius: 5px;
+    background-color: green;
+    font-size:12px ;
+}
+
+.product-card button:hover{
+    background-color:rgb(94, 238, 16);
+    color: rgb(225, 13, 13);
+}
+
+.product-card button:active{
+    background-color: rosybrown;
+}
+
+
+
+.box{
+    margin: 30px 50px;
+    padding: 30px;
+    height: 400px;
+    width: 900px;
+    border:3px solid gray;
+    border-radius: 15px;
+    background-color:dimgray;
+
+}
+
+.box{
+    color: aliceblue;
+}
+
+.product-description {
+   font-size: 16px;
+}
+
